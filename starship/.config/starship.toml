@@ -28,6 +28,7 @@ $pixi\
 [](fg:color_bg3 bg:color_bg1)\
 $time\
 [ ](fg:color_bg1)\
+$status\
 $line_break$character"""
 
 palette = 'gruvbox_dark'
@@ -173,6 +174,11 @@ disabled = false
 time_format = "%r"
 style = "bg:color_bg1"
 format = '[[  $time ](fg:color_fg0 bg:color_bg1)]($style)'
+
+[status]
+disabled = false
+style = "fg:color_red"
+format = '[\[$status\]]($style)'
 
 [line_break]
 disabled = false
